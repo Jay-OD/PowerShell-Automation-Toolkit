@@ -26,19 +26,19 @@ The purpose of this project is to demonstrate:
 
 All scripts are stored in the scripts directory.
 
-system-health.ps1
+* system-health.ps1
 Collects system information including disk usage, memory usage, CPU load, uptime, and Windows version.
 
-cleanup-temp.ps1
+* cleanup-temp.ps1
 Removes temporary files from Windows and user directories to improve performance and free disk space.
 
-installed-software.ps1
+* installed-software.ps1
 Generates a list of installed applications and exports the results to a CSV file for auditing or troubleshooting.
 
-restart-service.ps1
+* restart-service.ps1
 Checks the status of a specified Windows service and restarts if required.
 
-network-dianostics.ps1
+* network-dianostics.ps1
 Runs basic network tests including ping, tracert, DNS lookup and adapter infomation.
 
 ## Real World Use Cases
